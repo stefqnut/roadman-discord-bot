@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  roadman-bot:
+    build: .
+    image: ghcr.io/stefannut/roadman:latest
+    container_name: roadman-discord-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - .:/app
