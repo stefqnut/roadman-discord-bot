@@ -131,3 +131,5 @@ python3 main.py
 ## 📄 License
 
 Distributed under the **MIT License**. See `LICENSE` for more information.
+
+<!-- update: 2023 maintenance -->
