@@ -293,3 +293,5 @@ class Moderation(commands.Cog):
 
 async def setup(bot):
     await bot.add_cog(Moderation(bot))
+
+<!-- update: 2024 maintenance -->
