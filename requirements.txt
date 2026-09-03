@@ -1,6 +1,0 @@
-# Discord.py 2022 Bot Requirements
-discord.py>=2.0.0
-python-dotenv>=0.20.0
-aiohttp>=3.8.1
-
-<!-- update: 2020 maintenance -->
